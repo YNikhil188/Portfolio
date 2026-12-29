@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const AboutSection = () => {
   const stats = [
-    { label: "CGPA", value: "8.5 / 10", icon: "🎓" },
+    { label: "CGPA", value: "8.67 / 10", icon: "🎓" },
     { label: "Projects Completed", value: "3+", icon: "📦" },
     { label: "Certifications Earned", value: "18+", icon: "📜" },
   ];
