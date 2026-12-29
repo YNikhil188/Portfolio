@@ -12,7 +12,7 @@ export const personalInfo = {
 export const stats = [
   { value: 3, suffix: "+", label: "Major Projects" },
   { value: 4, suffix: "+", label: "Certifications" },
-  { value: 8.5, suffix: "", label: "CGPA" },
+  { value: 8.67, suffix: "", label: "CGPA" },
 ];
 
 export const about = {
@@ -40,11 +40,11 @@ export const experiences: Experience[] = [
   {
     company: "SIMATS ENGINEERING",
     role: "Bachelor of Engineering in Computer Science",
-    period: "Aug 2022 - Present",
+    period: "Aug 2022 - July 2026",
     type: "education",
     summary: "Pursuing B.E in Computer Science with focus on full-stack development and modern web technologies.",
     bullets: [
-      "CGPA: 8.5",
+      "CGPA: 8.67",
       "Coursework: Data Structures, Web Development, Database Management, Software Engineering",
       "Active in technical projects and hands-on learning of industry practices",
     ],
