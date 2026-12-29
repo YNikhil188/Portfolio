@@ -148,7 +148,7 @@ const ContactSection = () => {
           </h2>
           <div className="w-24 h-1.5 bg-gradient-to-r from-cyan-400 to-blue-500 mx-auto rounded-full" />
           <p className="text-muted-foreground max-w-xl mx-auto text-sm sm:text-base leading-relaxed px-2 sm:px-0">
-            Open to backend, full-stack, platform, AI security, observability, and GenAI product engineering opportunities, as well as thoughtful collaborations.
+            Open to Java Backend / Full-Stack Developer, with AI integration as an additional interest, as well as thoughtful collaborations.
           </p>
         </motion.div>
 
@@ -157,7 +157,7 @@ const ContactSection = () => {
           initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 16 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: shouldReduceMotion ? 0.2 : 0.6, delay: shouldReduceMotion ? 0 : 0.05 }}
-          className="block lg:hidden mb-10 mx-auto w-full max-w-xs sm:max-w-sm"
+          className="block lg:hidden mb-10 mx-auto w-full max-w-xs sm:max-w-sm" 
         >
           <Card3D>
             <Image
@@ -182,7 +182,7 @@ const ContactSection = () => {
                 <div>
                   <h3 className="text-3xl font-bold mb-3 tracking-tight">Let&apos;s Build Something</h3>
                   <p className="text-base text-muted-foreground leading-relaxed" style={{ textWrap: "pretty" }}>
-                    If you&apos;re hiring for backend, full-stack, platform, AI security, observability, or GenAI product engineering work, I&apos;d love to talk. I&apos;m also open to thoughtful collaborations and open-source conversations.
+                    If you&apos;re hiring for Java Backend / Full-Stack Developer, with AI integration as an additional interest, I&apos;d love to talk. I&apos;m also open to thoughtful collaborations and open-source conversations.
                   </p>
                 </div>
 
