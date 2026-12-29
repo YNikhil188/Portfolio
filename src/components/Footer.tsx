@@ -56,7 +56,7 @@ const Footer = () => (
 
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between mb-8 text-center sm:text-left">
             <p className="text-sm font-medium text-foreground/85">
-              Open to backend, full-stack, platform, AI security, observability, and GenAI product engineering roles.
+              Open to Java Backend / Full-Stack Developer, with AI integration as an additional interest.
             </p>
             <a
               href={personalInfo.resumeUrl}
@@ -70,7 +70,7 @@ const Footer = () => (
           {/* Mobile: centered social icons above copyright | Desktop: copyright-left icons-right */}
           <div className="flex flex-col-reverse sm:flex-row items-center justify-between gap-6">
             <p className="text-xs text-muted-foreground/60 text-center sm:text-left font-medium">
-              © {new Date().getFullYear()}  Yalaka Nikhil Reddy · Built with Next.js &amp; Tailwind
+              © {new Date().getFullYear()}{" "}Yalaka Nikhil Reddy · All rights reserved · Built with Next.js &amp; Tailwind CSS
             </p>
 
             <div className="flex items-center gap-3">
